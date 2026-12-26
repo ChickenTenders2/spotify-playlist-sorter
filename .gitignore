@@ -1,0 +1,5 @@
+__pycache__/
+.env
+
+# Exported songs are personal listening data
+*.csv
